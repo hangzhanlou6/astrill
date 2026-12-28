@@ -1,7 +1,5 @@
 # Astrill：给重视稳定体验的多设备用户
 
-![Astrill 官网](assets/og-image.png)
-
 [**立即访问 Astrill 官网 →**](https://astrill.online)
 
 Astrill 适合希望从容处理工作、学习、内容浏览和设备切换的用户。搜索 Astrill VPN、Astrill 官网或 Astrill 下载时，直接从官网进入，快速完成账户注册、客户端选择与方案比较。
